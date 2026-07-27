@@ -11,8 +11,6 @@ Atualmente estou aprofundando meus conhecimentos em computação em nuvem, estud
 - SQL
 - Git e GitHub
 - REST APIs
-- Python
-- Kotlin
 - AWS (em estudo)
 <!--
 **raiani-guima/raiani-guima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
