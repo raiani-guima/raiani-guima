@@ -2,6 +2,9 @@
 
 Sou desenvolvedora backend com experiência em Java e Spring Boot. Gosto de construir aplicações bem estruturadas, entender como elas funcionam e buscar soluções que façam sentido para problemas reais.
 
+Meu perfil é novo pois perdi o antigo 🙁
+mas nada como recomeçar..
+
 Atualmente estou aprofundando meus conhecimentos em computação em nuvem, estudando para a certificação AWS Cloud Practitioner (CLF-C02), além de desenvolver projetos voltados para backend e Inteligência Artificial.
 
 ## Tecnologias
